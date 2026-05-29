@@ -1,1 +1,0 @@
-# -Atividade-Assincrona-Banco-Vetorizado-para-IA
